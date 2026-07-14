@@ -1,0 +1,32 @@
+Acme SaaS — Frequently Asked Questions
+========================================
+
+REFUND POLICY
+We offer a 30-day money-back guarantee on all paid plans. Contact support@acme.com to request a refund — no questions asked. Refunds are processed within 5–7 business days.
+
+PRICING
+- Starter: Free — 1 chatbot, 100 messages/month
+- Pro: $29/month — 5 chatbots, embed widget, 5,000 messages
+- Business: $99/month — unlimited chatbots, custom branding, 50,000 messages
+
+All plans include document upload and in-app chat. Annual billing saves 20%.
+
+ACCOUNT & BILLING
+You can upgrade or downgrade your plan anytime from the Billing page. Changes take effect immediately. Downgrades apply at the end of the current billing cycle.
+
+To cancel: go to Billing → Manage subscription → Cancel. Your data is retained for 30 days after cancellation.
+
+SUPPORT HOURS
+Our support team is available Monday–Friday, 9am–6pm EST. Email support@acme.com or use the in-app chat. Pro and Business customers get priority response within 4 hours.
+
+API ACCESS
+API access is available on Business plans. Generate API keys from Settings → API. Rate limit: 100 requests/minute on Business, 10/minute on Pro.
+
+DATA & PRIVACY
+We store your uploaded documents encrypted at rest. We do not use your data to train AI models. See our Privacy Policy at acme.com/privacy.
+
+INTEGRATIONS
+KnowFlow embed widget works on any website. For WordPress, use our plugin. For Shopify, add the script to your theme's footer.liquid.
+
+TROUBLESHOOTING
+Chatbot not answering correctly? Make sure your documents are uploaded and show status "ready". Try rephrasing your question. Check that you haven't exceeded your monthly message limit.
